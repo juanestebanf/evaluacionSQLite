@@ -30,7 +30,7 @@ class DatabaseHelper {
           )
         ''');
 
-        // Cargar datos de ejemplo (15)
+        //datos de ejemplo
         for (int i = 1; i <= 15; i++) {
           await db.insert('galeria', {
             'titulo': 'Imagen $i',
